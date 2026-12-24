@@ -1,10 +1,12 @@
 def ChkGreater(A,B):
     if A > B:
-        print(A)
+        return A
     else:
-        print(B)
+        return B
         
 No1 = int(input("Enter first number: "))
 No2 = int(input("Enter second number: "))
 
 result = ChkGreater(No1,No2)
+
+print("Greater number is:", result)
