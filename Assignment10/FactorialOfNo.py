@@ -1,3 +1,8 @@
+#####################################################
+#   Write a program which accepts one number and    #
+#   prints factorial of that number.                #
+#####################################################
+
 def Factorial(No):
     if No < 0:
         return "Factorial is not defined for negative numbers"

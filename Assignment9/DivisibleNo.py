@@ -1,3 +1,8 @@
+###########################################################
+#   Write a program which accepts one number and checks   #
+#   whether it is divisible by 3 and 5.                   #
+###########################################################
+
 def CheckDivisible(num):
     if num % 3 == 0 and num % 5 == 0:
          return True
