@@ -1,1 +1,0 @@
-#6 is a perfect number because its proper divisors are 1, 2, and 3, and their sum is 6. 

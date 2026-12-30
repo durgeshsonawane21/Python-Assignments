@@ -1,3 +1,8 @@
+#########################################################
+#   Write a program which accepts radius of circle and  #
+#   prints area of circle.                              #
+#########################################################
+
 def AreaOfCircle(Rad):
     area = 3.14 * Rad * Rad
     return area

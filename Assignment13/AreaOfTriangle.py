@@ -1,3 +1,8 @@
+################################################
+#   Write a program which accepts length and   #
+#   width of rectangle and prints area.        #
+################################################
+
 def AreaOfTriangle(length, width):
     Area = 0.5 * length * width
     return Area
