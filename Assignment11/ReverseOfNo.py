@@ -1,3 +1,8 @@
+###################################################
+#   Write a program which accepts one number and  #
+#   prints reverse of that number.                #
+###################################################
+
 def ReverOfNo(Num):
     No = 0
     while Num > 0:

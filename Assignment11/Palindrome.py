@@ -1,3 +1,8 @@
+##########################################################
+#   Write a program which accepts one number and checks  #
+#   whether it is palindrome or not.                     #
+##########################################################
+
 def Palindrome(Num):
     Temp = Num
     Rev = 0

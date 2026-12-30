@@ -1,3 +1,9 @@
+####################################################
+#   Write a program which accepts one number and   #
+#   prints count of digits in that number.         #
+####################################################
+
+
 def CountDigit(Num):
     Count = 0
     while Num > 0:

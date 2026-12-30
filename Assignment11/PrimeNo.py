@@ -1,3 +1,8 @@
+#####################################################
+#   Write a program which accepts one number and    #
+#   checks whether it is prime or not.              #
+#####################################################
+
 def Prime(No):
    if No <= 1:
       return False

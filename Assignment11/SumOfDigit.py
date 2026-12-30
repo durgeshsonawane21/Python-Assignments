@@ -1,3 +1,9 @@
+######################################################
+#   Write a program which accepts one number and     #
+#   prints sum of digits.                            #
+######################################################
+
+
 def SumOfDigit(Num):
     Sum = 0
     while Num > 0:
